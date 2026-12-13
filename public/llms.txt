@@ -1,0 +1,21 @@
+# Shema (ሽመና) · Yonas — Web Developer, AI Automation & Digital Marketing (Ethiopia)
+
+> Shema is founded by Yonas, a Web Developer, AI Automation Specialist, and Digital Marketing Strategist based in Ethiopia, helping businesses grow online with fast websites, intelligent AI workflows, custom software, paid social advertising, and SEO/GEO visibility.
+
+## Core Services
+- **01 Digital Marketing**: Targeted Facebook Ads, TikTok Ads, and Instagram Ads campaigns designed for measurable ROI and lead generation.
+- **02 AI Automation**: 24/7 customer support chatbots, AI voice agents, AI receptionists, automated lead generation, and smart follow-up sequences.
+- **03 Website Development**: High-speed business websites, e-commerce platforms, and conversion-focused landing pages built with modern web frameworks.
+- **04 Software Development**: Custom mobile apps, CRM platforms, ERP systems, and bespoke business software tailored to operational workflows.
+- **05 SEO & GEO**: Search Engine Optimization (Google) and Generative Engine Optimization (ChatGPT, Claude, Gemini, Perplexity) for regional and international discovery.
+
+## Languages & Routes
+- English (Default): `/en` (and `/`)
+- Amharic (አማርኛ): `/am`
+- Arabic (العربية, RTL): `/ar`
+- French (Français): `/fr`
+- Afaan Oromo: `/om`
+
+## Contact
+- WhatsApp: https://wa.me/[NUMBER]
+- Telegram: https://t.me/[USERNAME]
